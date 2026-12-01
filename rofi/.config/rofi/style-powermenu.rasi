@@ -1,9 +1,0 @@
-@import "style.rasi"
-
-window {
-    width:  200;
-}
-
-listview {
-    lines:  5;
-}

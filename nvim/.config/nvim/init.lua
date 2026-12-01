@@ -6,7 +6,7 @@ require("keymaps")
 require("autocmds")
 require("lsp")
 
-require("plugins.silentium")
+require("plugins.base16")
 require("plugins.oil")
 require("plugins.which-key")
 require("plugins.telescope")
@@ -16,14 +16,14 @@ require("plugins.autotags")
 require("plugins.lualine")
 require("plugins.gitsigns")
 
-vim.cmd.colorscheme("silentium")
-
-vim.cmd([[
-    highlight Normal guibg=#282828
-    highlight Visual guibg=#141414
-    highlight CursorLine guibg=#141414
-]])
-
 -- vim.cmd("cd ~")
 
 --vim.pack.update()
+
+local ok, matugen = pcall(require, "matugen")
+if ok then
+	matugen.setup()
+end
+
+local ok, matugen = pcall(require, 'matugen')
+if ok then matugen.setup() end
