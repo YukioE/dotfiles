@@ -4,13 +4,13 @@ spectrum_frame_rate = 30
 
 [bar.default]
 capsule_radius = 0
-end = [ "tray", "network", "volume", "battery", "control-center" ]
+end = [ "tray", "bar", "network", "volume", "battery", "control-center" ]
 font_family = "Atkinson Hyperlegible"
 margin_ends = 0
 padding = 5
 radius = 0
 shadow = false
-start = [ "workspaces", "bar" ]
+start = [ "workspaces" ]
 thickness = 30
 
 [battery]
@@ -142,7 +142,7 @@ position_vertical = "top_right"
 
 [plugins]
 auto_update = "none"
-enabled = [ "icefish/phone-connect" ]
+enabled = [ "icefish/phone-connect", "thaer99ob/default-apps" ]
 
 [shell]
 app_icon_color = "primary"
@@ -190,6 +190,7 @@ wallpaper_scheme = "muted"
         "discord",
         "libreoffice",
         "neovim",
+        "obsidian",
         "steam",
         "fastfetch",
         "obs",
@@ -207,10 +208,16 @@ transition_duration = 200
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/yukio/Pictures/wallpapers/blade_runner_2049.png"
+    path = "/home/yukio/Pictures/wallpapers/wallhaven-13qk8w.jpg"
 
     [wallpaper.last]
-    path = "/home/yukio/Pictures/wallpapers/blade_runner_2049.png"
+    path = "/home/yukio/Pictures/wallpapers/wallhaven-13qk8w.jpg"
+
+    [wallpaper.monitors.DP-1]
+    path = "/home/yukio/Pictures/wallpapers/wallhaven-13qk8w.jpg"
+
+    [wallpaper.monitors.DP-3]
+    path = "/home/yukio/Pictures/wallpapers/wallhaven-13qk8w.jpg"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/yukio/Pictures/wallpapers/blade_runner_2049.png"

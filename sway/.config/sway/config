@@ -25,7 +25,6 @@ exec obsidian
 exec steam
 exec keepassxc
 exec autotiling
-exec --no-startup-id /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 
 exec tailscale up && tailscale systray
 exec syncthing --no-browser
@@ -135,7 +134,7 @@ assign [app_id="spotify"] workspace 10
 assign [app_id="discord"] workspace 4
 assign [app_id="obsidian"] workspace 2
 assign [app_id="firefox"] workspace 1
-assign [app_id="org.keepassxc.KeePassXC"] workspace 10
+assign [app_id="org.keepassxc.KeePassXC" title=".*passwd.*"] workspace 10
 
 include /etc/sway/config.d/*
 
