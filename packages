@@ -11,6 +11,7 @@ ghostty
 git
 grim
 gvfs
+hypr-kdeconnect-fix-git
 imagemagick
 imv
 kdeconnect
@@ -20,6 +21,7 @@ less
 libreoffice-fresh
 loupe
 luciole
+luciole-git
 ludusavi-bin
 lynx
 mako
@@ -36,6 +38,7 @@ nvidia-utils
 nwg-look
 obsidian
 pipewire
+python-pywalfox
 qbittorrent
 qt5ct
 qt6ct
