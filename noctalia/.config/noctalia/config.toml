@@ -41,6 +41,9 @@ widget_order = [ "desktop-widget-0000000000000002", "desktop-widget-000000000000
 
         [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
         background = true
+        background_opacity = 1.0
+        background_padding = 5
+        background_radius = 0
         forecast_days = 6
         shadow = false
         show_forecast = true
@@ -60,6 +63,9 @@ widget_order = [ "desktop-widget-0000000000000002", "desktop-widget-000000000000
         album_art_background = false
         album_art_blur = 96
         audio_visualizer = true
+        background_opacity = 1.0
+        background_padding = 5
+        background_radius = 0
         hide_when_no_media = true
         layout = "vertical"
         shadow = false
