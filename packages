@@ -1,4 +1,5 @@
-bluetuith-bin
+7zip
+autotiling
 btop
 cliphist
 discord
@@ -10,7 +11,6 @@ ghostty
 git
 grim
 gvfs
-hyprlock
 imagemagick
 imv
 kdeconnect
@@ -19,6 +19,7 @@ lazygit
 less
 libreoffice-fresh
 loupe
+luciole
 ludusavi-bin
 lynx
 mako
@@ -28,6 +29,7 @@ nano
 ncdu
 neovim-nightly-bin
 nmap
+noctalia
 nodejs
 noto-fonts-emoji
 nvidia-utils
@@ -38,19 +40,14 @@ qbittorrent
 qt5ct
 qt6ct
 rclone
-rofi
 slurp
 spicetify-cli
 spotify
 steam
 stow
-swayidle
 syncthing
 tailscale
 teamspeak3
-themix-full-git
-thunar
-thunar-volman
 timeshift
 tlp
 tree
@@ -61,13 +58,8 @@ vesktop-bin
 via-bin
 vlc
 vscodium-bin
-waybar
 wget
-wifitui-bin
-wiremix
 wl-copy
-wob
 xdg-desktop-portal-wlr
 yazi
 zsh
-7zip
