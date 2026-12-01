@@ -100,7 +100,7 @@ transition_duration = 200
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1" ]
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-widget-0000000000000002" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -109,9 +109,9 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
 
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
-    box_width = 810.0
+    box_width = 720.0
     cx = 960.0
-    cy = 898.0
+    cy = 766.0
     output = "eDP-1"
     placement_height = 1080.0
     placement_width = 1920.0
@@ -120,7 +120,7 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.88
+        background_opacity = 0.8
         background_radius = 12.0
         center_password_text = false
         input_opacity = 1.0
@@ -133,8 +133,45 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
-        show_unlock_hint = true
+        show_unlock_hint = false
         show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 64.0
+    box_width = 208.0
+    cx = 960.0
+    cy = 476.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = true
+        background_opacity = 0.8
+        background_padding = 10
+        background_radius = 0
+        center_text = true
+        clock_style = "digital"
+        format = "{:%d.%m.%y}"
+        shadow = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 192.0
+    box_width = 208.0
+    cx = 960.0
+    cy = 332.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background_radius = 0
+        format = "{:%H\\n%M}"
+        shadow = false
 
 [nightlight]
 enabled = true
@@ -176,7 +213,8 @@ show_close_buttons = false
     [shell.panel]
     open_near_click_control_center = true
     open_near_click_session = true
-    wallpaper_placement = "floating"
+    open_near_click_wallpaper = true
+    wallpaper_placement = "attached"
     wallpaper_position = "center"
     wallpaper_show_names = false
 
@@ -186,7 +224,7 @@ show_close_buttons = false
 [theme]
 mode = "auto"
 source = "wallpaper"
-wallpaper_scheme = "muted"
+wallpaper_scheme = "m3-rainbow"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kitty", "luciole", "qt", "sway" ]
@@ -214,10 +252,10 @@ transition_duration = 200
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/yukio/Pictures/wallpapers/wallhaven-13qk8w.jpg"
+    path = "/home/yukio/Pictures/wallpapers/blade_runner_2049.png"
 
     [wallpaper.last]
-    path = "/home/yukio/Pictures/wallpapers/wallhaven-13qk8w.jpg"
+    path = "/home/yukio/Pictures/wallpapers/blade_runner_2049.png"
 
     [wallpaper.monitors.DP-1]
     path = "/home/yukio/Pictures/wallpapers/wallhaven-13qk8w.jpg"

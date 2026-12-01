@@ -138,4 +138,5 @@ assign [app_id="org.keepassxc.KeePassXC" title=".*passwd.*"] workspace 10
 
 include /etc/sway/config.d/*
 
+
 include ~/.config/sway/noctalia
