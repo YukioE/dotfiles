@@ -3,6 +3,10 @@ enable_overdrive = true
 spectrum_frame_rate = 30
 
 [bar.default]
+capsule = true
+capsule_border_width = 0.0
+capsule_opacity = 0.0
+capsule_padding = 3.0
 capsule_radius = 0
 end = [ "tray", "bar", "network", "volume", "battery", "control-center" ]
 font_family = "Atkinson Hyperlegible"
@@ -94,6 +98,7 @@ auto_locate = true
 [lockscreen]
 blurred_desktop = true
 fingerprint = false
+grace_period_seconds = 5
 transition = [ "fade" ]
 transition_duration = 200
 
@@ -108,7 +113,7 @@ widget_order = [
 ]
 
     [lockscreen_widgets.grid]
-    cell_size = 16
+    cell_size = 64
     major_interval = 4
     visible = true
 
@@ -155,17 +160,17 @@ widget_order = [
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
         background_color = "surface_container"
         background_opacity = 0.8
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
+        background_radius = 0.0
+        center_password_text = true
+        input_opacity = 0.8
+        input_radius = 0.0
         layout = "regular"
         show_caps_lock = true
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
         show_media_controls = true
-        show_password_reveal = true
+        show_password_reveal = false
         show_session_buttons = true
         show_unlock_hint = false
         show_weather = true

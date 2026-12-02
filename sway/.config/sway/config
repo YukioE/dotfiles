@@ -13,8 +13,8 @@ output "Ancor Communications Inc ASUS PB277 0x0003C51C" mode 2560x1440 pos 2560 
 
 font JetBrainsMono Nerd Font 11
 
-default_border pixel 2
-default_floating_border pixel 2
+default_border pixel 3
+default_floating_border pixel 3
 smart_borders no_gaps
 gaps inner 0
 
@@ -137,6 +137,7 @@ assign [app_id="firefox"] workspace 1
 assign [app_id="org.keepassxc.KeePassXC" title=".*passwd.*"] workspace 10
 
 include /etc/sway/config.d/*
+
 
 
 include ~/.config/sway/noctalia
