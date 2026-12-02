@@ -60,8 +60,8 @@ float ease(float x) {
     return pow(1.0 - x, 3.0);
 }
 
-const vec4 TRAIL_COLOR = vec4(0.8, 0.8, 0.8, 0.1);
-const float DURATION = 0.15; //IN SECONDS
+#define TRAIL_COLOR iCurrentCursorColor
+const float DURATION = 0.2; //IN SECONDS
 
 void mainImage(out vec4 fragColor, in vec2 fragCoord)
 {
@@ -103,7 +103,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord)
     float fadeFactor = 1.0 - smoothstep(lineLength, sdfCurrentCursor, easedProgress * lineLength);
 
     // Apply fading effect to trail color
-    vec4 fadedTrailColor = TRAIL_COLOR * fadeFactor;
+    vec4 fadedTrailColor = TRAIL_COLOR;
 
     // Blend trail with fade effect
     newColor = mix(newColor, fadedTrailColor, antialising(sdfTrail));
