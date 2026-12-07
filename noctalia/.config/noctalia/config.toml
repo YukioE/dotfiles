@@ -23,6 +23,9 @@ warning_threshold = 30
 [calendar]
 enabled = true
 
+[control_center.calendar]
+show_events_card = false
+
 [desktop_widgets]
 schema_version = 2
 widget_order = [ "desktop-widget-0000000000000002", "desktop-widget-0000000000000001" ]
@@ -241,7 +244,8 @@ settings_expand_all_groups = true
 show_close_buttons = false
 
     [shell.animation]
-    enabled = false
+    enabled = true
+    speed = 2.00
 
     [shell.launcher]
     categories = false
@@ -266,10 +270,10 @@ show_close_buttons = false
 [theme]
 mode = "auto"
 source = "wallpaper"
-wallpaper_scheme = "m3-rainbow"
+wallpaper_scheme = "muted"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kitty", "luciole", "qt", "sway" ]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kitty", "luciole", "qt", "sway", "umbriel" ]
     community_ids = [
         "spicetify",
         "pywalfox",

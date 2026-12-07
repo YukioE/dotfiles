@@ -1,0 +1,164 @@
+[general]
+autostart = [
+  "noctalia",
+  "discord",
+  "spotify",
+  "firefox",
+  "obsidian",
+  "steam",
+  "keepassxc",
+  "sh -c 'tailscale up && tailscale systray'",
+  "syncthing --no-browser",
+]
+
+[output."Ancor Communications Inc ASUS PB277 0x0000F421"]
+mode = "2560x1440"
+position = [0, 1015]
+tearing = true
+workspace_axis = "horizontal"
+
+[output."Ancor Communications Inc ASUS PB277 0x0003C51C"]
+mode = "2560x1440"
+position = [2560, 0]
+transform = "270"
+tearing = true
+workspace_axis = "vertical"
+
+[appearance]
+border_width = 3
+corner_radius = 0
+
+[appearance.shadow]
+enabled = false
+
+[animation]
+duration_ms = 100
+curve = "linear"
+
+[layout]
+extent_presets = [0.5, 1.0]
+gap = 0
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+
+[workspaces]
+back_and_forth = true
+
+[input.keyboard]
+layout = "de,us"
+options = "caps:escape"
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+disable_while_typing = true
+
+[input.mouse]
+accel_profile = "flat"
+sensitivity = -0.5
+
+[input.focus]
+follows_mouse = "always"
+
+[input.cursor]
+follows_focus = true
+warp_on_open = true
+
+[keybinds]
+"Mod+Return" = { action = "spawn ghostty", repeat = false }
+"Mod+R" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+C" = { action = "config-reload", repeat = false }
+"Mod+Shift+Q" = "spawn noctalia msg panel-toggle session"
+"Mod+Shift+V" = "spawn noctalia msg panel-toggle clipboard"
+"Mod+Shift+S" = "spawn noctalia msg screenshot-region --confirm-region"
+"Mod+Shift+X" = "spawn noctalia msg color-pick"
+"Mod+Shift+Space" = { action = "keyboard-layout-next", repeat = false }
+
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-up"
+"Mod+L" = "window-focus-right"
+
+"Mod+Shift+H" = "window-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "window-move-right"
+
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+0" = "workspace-switch --index 10"
+
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+"Mod+Shift+6" = "window-move-to-workspace --index 6"
+"Mod+Shift+7" = "window-move-to-workspace --index 7"
+"Mod+Shift+8" = "window-move-to-workspace --index 8"
+"Mod+Shift+9" = "window-move-to-workspace --index 9"
+"Mod+Shift+0" = "window-move-to-workspace --index 10"
+
+"Mod+X" = { action = "workspace-move-to-output-next", repeat = false }
+
+"Mod+W" = { action = "overview-toggle", repeat = false }
+"Mod+V" = { action = "layout-toggle-split", repeat = false }
+"Mod+D" = { action = "window-cycle-primary-extent", repeat = false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+Space" = { action = "window-focus-switch-floating", repeat = false }
+
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+
+[[window_rule]]
+match.app_id = "^firefox$"
+default_workspace = "1"
+
+[[window_rule]]
+match.app_id = "^obsidian$"
+default_workspace = "2"
+
+[[window_rule]]
+match.app_id = "^discord$"
+default_workspace = "4"
+
+[[window_rule]]
+match.app_id = "^spotify$"
+default_workspace = "10"
+
+[[window_rule]]
+match.app_id = "^org[.]keepassxc[.]KeePassXC$"
+match.title = ".*passwd.*"
+default_workspace = "10"
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielShortcuts$"
+default_floating = true
+default_floating_size_px = { width = 940, height = 640 }
+
+[include]
+files = ["eink/effect.toml"]
+
+[effects]
+#screen = "eink-inverted"
+
+[include.optional]
+files = ["noctalia.toml"]
