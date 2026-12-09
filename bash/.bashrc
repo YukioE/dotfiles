@@ -8,11 +8,12 @@
 [ "$(tty)" = "/dev/tty2" ] && exec start-umbriel
 [ "$(tty)" = "/dev/tty3" ] && exec dbus-run-session sway --unsupported-gpu
 
-alias ls='ls --color=auto'
-alias ll='ls -la'
+alias l='eza -a'
+alias ll='eza -lah --git --icons'
 alias grep='grep --color=auto'
 alias v='nvim'
 alias ff='fastfetch'
+alias vf='f=$(fzf --preview "bat --color=always {}") && nvim "$f"'
 PS1='[\u@\h \W]\$ '
 
 ff
@@ -26,4 +27,5 @@ function y() {
 	command rm -f -- "$tmp"
 }
 
-y
+eval "$(zoxide init bash)"
+eval "$(fzf --bash)"
