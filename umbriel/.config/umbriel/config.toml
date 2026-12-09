@@ -45,7 +45,11 @@ extent_presets = [0.5, 1.0]
 gap = 0
 
 [layout.scrolling]
-default_extent_fraction = 1.0
+default_extent_fraction = 0.5
+
+[[window_rule]]
+match.is_alone = true
+default_maximize = true
 
 [workspaces]
 back_and_forth = true
@@ -148,6 +152,11 @@ default_workspace = "10"
 match.app_id = "^org[.]keepassxc[.]KeePassXC$"
 match.title = ".*passwd.*"
 default_workspace = "10"
+
+[[window_rule]]
+match.app_id = "^org[.]keepassxc[.]KeePassXC$"
+match.is_dialog = true
+attach_to_parent = false
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.UmbrielSharePicker$"

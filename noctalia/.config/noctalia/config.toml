@@ -230,7 +230,7 @@ show_hidden = true
 
 [plugins]
 auto_update = "none"
-enabled = [ "icefish/phone-connect", "thaer99ob/default-apps", "nightwatch75/file-search" ]
+enabled = [ "thaer99ob/default-apps", "nightwatch75/file-search" ]
 
 [shell]
 app_icon_color = "primary"
@@ -270,7 +270,8 @@ show_close_buttons = false
 [theme]
 mode = "auto"
 source = "wallpaper"
-wallpaper_scheme = "muted"
+terminal_colors = "standard"
+wallpaper_scheme = "soft"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kitty", "luciole", "qt", "sway", "umbriel" ]
