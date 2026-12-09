@@ -16,6 +16,7 @@ mode = "2560x1440"
 position = [0, 1015]
 tearing = true
 workspace_axis = "horizontal"
+workspaces = 10
 
 [output."Ancor Communications Inc ASUS PB277 0x0003C51C"]
 mode = "2560x1440"
@@ -23,6 +24,10 @@ position = [2560, 0]
 transform = "270"
 tearing = true
 workspace_axis = "vertical"
+workspaces = 10
+
+[output.eDP-1]
+workspaces = 10
 
 [appearance]
 border_width = 3
@@ -40,7 +45,7 @@ extent_presets = [0.5, 1.0]
 gap = 0
 
 [layout.scrolling]
-default_extent_fraction = 0.5
+default_extent_fraction = 1.0
 
 [workspaces]
 back_and_forth = true
