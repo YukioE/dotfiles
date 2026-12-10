@@ -34,6 +34,7 @@ function y() {
 
 eval "$(zoxide init zsh)"
 source <(fzf --zsh)
+export FZF_DEFAULT_COMMAND='fd --type f --exclude .git --follow --hidden'
 eval "$(starship init zsh)"
 
 ff
