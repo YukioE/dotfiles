@@ -276,7 +276,7 @@ wallpaper_scheme = "soft"
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kitty", "luciole", "qt", "sway", "umbriel" ]
     community_ids = [
-        "spicetify",
+        "spotifast",
         "pywalfox",
         "discord",
         "libreoffice",
