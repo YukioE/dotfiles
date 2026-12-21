@@ -8,7 +8,7 @@ capsule_border_width = 0.0
 capsule_opacity = 0.0
 capsule_padding = 3.0
 capsule_radius = 0
-end = [ "tray", "bar", "network", "volume", "battery", "control-center" ]
+end = [ "tray", "network", "volume", "battery", "keyboard_layout", "control-center" ]
 font_family = "Atkinson Hyperlegible"
 margin_ends = 0
 padding = 5
@@ -19,6 +19,9 @@ thickness = 30
 
 [battery]
 warning_threshold = 30
+
+[bluetooth]
+connection_notifications = true
 
 [calendar]
 enabled = true
@@ -38,8 +41,8 @@ widget_order = [ "desktop-widget-0000000000000002", "desktop-widget-000000000000
     [desktop_widgets.widget.desktop-widget-0000000000000001]
     box_height = 256.0
     box_width = 192.0
-    cx = 1808.0
-    cy = 934.0
+    cx = 1792.0
+    cy = 220.0
     output = "eDP-1"
     placement_height = 1080.0
     placement_width = 1920.0
@@ -47,10 +50,11 @@ widget_order = [ "desktop-widget-0000000000000002", "desktop-widget-000000000000
     type = "weather"
 
         [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
-        background = true
+        background = false
         background_opacity = 1.0
         background_padding = 5
         background_radius = 0
+        color = "tertiary"
         forecast_days = 6
         shadow = false
         show_forecast = true
@@ -70,9 +74,11 @@ widget_order = [ "desktop-widget-0000000000000002", "desktop-widget-000000000000
         album_art_background = false
         album_art_blur = 96
         audio_visualizer = true
+        background = false
         background_opacity = 1.0
         background_padding = 5
         background_radius = 0
+        color = "tertiary"
         hide_when_no_media = true
         layout = "vertical"
         shadow = false
@@ -225,6 +231,9 @@ orientation = "vertical"
 position = "top_right"
 position_vertical = "top_right"
 
+    [osd.kinds]
+    media = false
+
 [plugin_settings."nightwatch75/file-search"]
 show_hidden = true
 
@@ -271,7 +280,7 @@ show_close_buttons = false
 mode = "auto"
 source = "wallpaper"
 terminal_colors = "standard"
-wallpaper_scheme = "soft"
+wallpaper_scheme = "muted"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kitty", "luciole", "qt", "sway", "umbriel" ]
@@ -288,6 +297,7 @@ wallpaper_scheme = "soft"
         "thunderbird",
         "lazydocker",
         "lazygit",
+        "starship",
         "yazi"
     ]
 
