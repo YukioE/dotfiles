@@ -16,18 +16,15 @@ mode = "2560x1440"
 position = [0, 1015]
 tearing = true
 workspace_axis = "horizontal"
-workspaces = 10
 
 [output."Ancor Communications Inc ASUS PB277 0x0003C51C"]
 mode = "2560x1440"
 position = [2560, 0]
 transform = "90"
 tearing = true
-workspace_axis = "vertical"
-workspaces = 10
+workspace_axis = "horizontal"
 
 [output.eDP-1]
-workspaces = 10
 workspace_axis = "horizontal"
 
 [appearance]
@@ -120,7 +117,7 @@ warp_on_open = true
 "Mod+Shift+9" = "window-move-to-workspace --index 9"
 "Mod+Shift+0" = "window-move-to-workspace --index 10"
 
-"Mod+X" = { action = "workspace-move-to-output-next", repeat = false }
+"Mod+X" = { action = "window-move-to-output-next", repeat = false }
 
 "Mod+W" = { action = "overview-toggle", repeat = false }
 "Mod+V" = { action = "layout-toggle-split", repeat = false }
